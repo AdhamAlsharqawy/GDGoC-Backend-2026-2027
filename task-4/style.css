@@ -1,0 +1,119 @@
+/* 1. Basic Selectors */
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 4px;
+}
+body {
+  background: #f4f4f4;
+  margin: 20px;
+}
+section {
+  background: #ffffff;
+  border: 2px solid #ccc;
+  padding: 15px;
+  margin-bottom: 25px;
+}
+p {
+  color: #1a237e;
+  background: #e8eaf6;
+  padding: 8px;
+  margin: 8px 0;
+}
+.highlight {
+  color: #ffffff;
+  background: #e65100;
+}
+#special {
+  color: #ffffff;
+  background: #2e7d32;
+  font-weight: bold;
+}
+#main-title {
+  color: #ffffff;
+  background: #37474f;
+  padding: 15px;
+  text-align: center;
+}
+h3, h4 {
+  color: #ad1457;
+  background: #fce4ec;
+  padding: 6px;
+}
+span {
+  display: inline-block;
+  background: #fff9c4;
+  color: #5d4037;
+  padding: 6px;
+  margin: 4px 0;
+}
+
+/* 2. Child Combinator */
+.parent {
+  border: 2px dashed #555;
+  padding: 10px;
+}
+.parent > * {
+  border: 2px solid #00695c;
+  margin: 6px 0;
+}
+.parent > p {
+  color: #ffffff;
+  background: #00897b;
+}
+.parent > div {
+  color: #ffffff;
+  background: #6a1b9a;
+  padding: 8px;
+}
+
+/* 3. Adjacent Sibling Combinator */
+h2 + p {
+  color: #ffffff;
+  background: #c62828;
+  font-weight: bold;
+}
+.box {
+  background: #eeeeee;
+  padding: 10px;
+  margin: 4px 0;
+}
+div + div {
+  color: #ffffff;
+  background: #0277bd;
+}
+
+/* 4. General Sibling Combinator */
+#general h2 ~ p {
+  color: #ffffff;
+  background: #ef6c00;
+}
+#start-div {
+  background: #cfd8dc;
+  padding: 10px;
+  margin: 8px 0;
+}
+#start-div ~ div {
+  color: #ffffff;
+  background: #283593;
+  padding: 10px;
+  margin: 4px 0;
+}
+h3 ~ span {
+  color: #ffffff;
+  background: #558b2f;
+}
+
+/* 5. Child Pseudo-Classes */
+.list {
+  border: 2px solid #444;
+  padding: 10px;
+}
+.list p:first-child {
+  color: #ffffff;
+  background: #d84315;
+}
+.list p:last-child {
+  color: #ffffff;
+  background: #4527a0;
+}

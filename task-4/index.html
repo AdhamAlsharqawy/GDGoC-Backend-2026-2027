@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 04 - CSS Selectors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 id="main-title">Task 04 - CSS Selectors</h1>
+
+  <!-- 1. Basic Selectors -->
+  <section id="basic">
+    <h2>1. Basic Selectors</h2>
+    <p>Element selector: this paragraph is styled by <code>p</code>.</p>
+    <p class="highlight">Class selector: styled by <code>.highlight</code>.</p>
+    <p id="special">ID selector: styled by <code>#special</code>.</p>
+    <h3>Grouping selector (h3, h4)</h3>
+    <h4>Same style as the h3 above</h4>
+    <span>Universal selector (*) gives every element a border radius, box-sizing and font.</span>
+  </section>
+
+  <!-- 2. Child Combinator -->
+  <section id="child">
+    <h2>2. Child Combinator ( > )</h2>
+    <div class="parent">
+      Parent div
+      <p>Direct child p</p>
+      <span>Direct child span</span>
+      <div>Direct child div</div>
+      <div class="nested">
+        Nested div (direct child of parent)
+        <p>Grandchild p (NOT selected by <code>.parent &gt; p</code>)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Adjacent Sibling Combinator -->
+  <section id="adjacent">
+    <h2>3. Adjacent Sibling Combinator ( + )</h2>
+    <p>This p is before the h2 inside this section? No, it follows the main h2 &rarr; it is selected by <code>h2 + p</code>.</p>
+    <p>Second p: not adjacent to h2, so not selected.</p>
+
+    <div class="box">First div</div>
+    <div class="box">Second div (immediately after a div)</div>
+    <div class="box">Third div (also immediately after a div)</div>
+  </section>
+
+  <!-- 4. General Sibling Combinator -->
+  <section id="general">
+    <h2>4. General Sibling Combinator ( ~ )</h2>
+    <p>Paragraph 1 after h2</p>
+    <p>Paragraph 2 after h2</p>
+    <p>Paragraph 3 after h2</p>
+
+    <div id="start-div">Specific div (#start-div)</div>
+    <div>Div sibling after #start-div</div>
+    <div>Another div sibling after #start-div</div>
+
+    <h3>Heading 3 in this section</h3>
+    <span>Span 1 after h3</span>
+    <span>Span 2 after h3</span>
+    <span>Span 3 after h3</span>
+  </section>
+
+  <!-- 5. Child Pseudo-Classes -->
+  <section id="pseudo">
+    <h2>5. Child Pseudo-Classes</h2>
+    <div class="list">
+      <p>Child 1 (first)</p>
+      <p>Child 2</p>
+      <p>Child 3</p>
+      <p>Child 4</p>
+      <p>Child 5 (last)</p>
+    </div>
+  </section>
+
+</body>
+</html>
